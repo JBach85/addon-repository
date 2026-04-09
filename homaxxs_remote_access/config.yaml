@@ -1,0 +1,17 @@
+name: Homaxxs Remote Access
+slug: homaxxs_remote_access
+description: Secure remote access to Home Assistant via Homaxxs / Cloudflare Tunnel.
+version: "1.0.0"
+url: https://homaxxs.com
+arch:
+  - aarch64
+  - amd64
+  - armv7
+startup: services
+boot: auto
+init: false
+options:
+  account_token: ""
+schema:
+  account_token: str
+image: "ghcr.io/homaxxs/addon-remote-access/{arch}"
